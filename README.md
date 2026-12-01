@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-# home
-Sitio web de Lanzilen.com
-=======
 # Lanzilen landing page
 Landing responsive en HTML5, CSS y Bootstrap 5.3.3.
 
