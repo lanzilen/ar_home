@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # home
 Sitio web de Lanzilen.com
 =======
@@ -15,3 +16,7 @@ Los íconos se implementan con Bootstrap Icons. Para cambiarlos, editá las clas
 
 Para GitHub Pages: subí el contenido de esta carpeta a la raíz del repositorio y elegí Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
 >>>>>>> origin/develop
+=======
+# ar_home
+home ar
+>>>>>>> origin/main
